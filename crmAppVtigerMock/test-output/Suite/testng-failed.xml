@@ -3,7 +3,7 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <classes>
-      <class name="MocKCreateContactTest.contactCreate">
+      <class name="MocKCreateContactTest.contactCreateTest">
         <methods>
           <include name="configBM"/>
           <include name="configBC"/>
@@ -13,7 +13,7 @@
           <include name="configAC"/>
           <include name="configAS"/>
         </methods>
-      </class> <!-- MocKCreateContactTest.contactCreate -->
+      </class> <!-- MocKCreateContactTest.contactCreateTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

@@ -16,7 +16,7 @@ import com.crm.VtigerMock.ObjectRepository.selectContactforTicketPage;
 
 import BaseClassUtility.Baseclass;
 
-public class contactCreate extends Baseclass {
+public class contactCreateTest extends Baseclass {
 	
 	@Test
 	public void createContactMethodTest() throws EncryptedDocumentException, IOException {

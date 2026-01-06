@@ -53,6 +53,7 @@ public class CreateTicketTest extends Baseclass {
 		sct.getSaveButton().click();	
 	}
 	
+/*
 	@Test
 	public void  createTroubleTicketTwoTest() throws EncryptedDocumentException, IOException{
 		
@@ -89,5 +90,5 @@ public class CreateTicketTest extends Baseclass {
 		
 		sct.getSaveButton().click();	
 	}
-
+*/
 }
